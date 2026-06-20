@@ -1,0 +1,44 @@
+#programming need some symbols to do operations
+
+symbols --> operators
+
+operators: performs the operations between the operands
+
+1.Arithmetic operators
+Addition ---> +
+Subtraction ---> -
+division --> /
+always return the float value 
+
+floor  division ---> //
+rounds the value 
+Example :
+print(10//3)
+output:3
+
+modular --> %
+returns --> remainder
+
+power --> **
+example : 2**3
+
+
+
+
+
+
+
+
+#Bitwise operators:
+computer understand's 0's and 1's
+
+performs opertions bit by bit 
+it compares each and every bit 
+
+operator     | Nmae 
+&              Bitwise AND 
+|              Bitwise or 
+^              Bitwise XOR
+~              Bitwise NOT
+<<             left shift
+>>             right shift
